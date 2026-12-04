@@ -9,6 +9,7 @@
 
 ## Hizmet sayfaları
 - [Ana sayfa](https://akdyapidekorasyon.com.tr/)
+- [Hakkımızda](https://akdyapidekorasyon.com.tr/hakkimizda.html)
 - [Asma tavan ve LED](https://akdyapidekorasyon.com.tr/kahramanmaras-asma-tavan-led.html)
 - [Alçıpan](https://akdyapidekorasyon.com.tr/kahramanmaras-alcipan.html)
 - [Modern TV ünitesi](https://akdyapidekorasyon.com.tr/kahramanmaras-tv-unitesi.html)
