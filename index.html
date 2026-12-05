@@ -464,8 +464,7 @@ html{scroll-behavior:smooth}
 .os-sekme button.on{background:#d4af37;color:#0b0c10;font-weight:700}
 .os-not{text-align:center;color:#94a3b8;font-size:.8rem;margin-top:10px}
 </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-MR0WM1WR3Y"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MR0WM1WR3Y');</script>
+<script>window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};</script><script src="/cerez.js" defer></script>
 <script>document.addEventListener('click',function(e){try{var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'',n=null;if(a.getAttribute('data-ev'))n=a.getAttribute('data-ev');else if(h.indexOf('tel:')===0)n='telefon_tiklama';else if(h.indexOf('wa.me')>-1||h.indexOf('whatsapp')>-1)n='whatsapp_tiklama';else if(h.indexOf('maps.app.goo.gl')>-1||h.indexOf('google.com/maps')>-1)n='harita_tiklama';else if(h.indexOf('instagram.com')>-1)n='instagram_tiklama';if(n&&window.gtag)gtag('event',n,{sayfa:location.pathname});}catch(x){}},true);</script>
 <style>header.hero{background:#0b0c10 url(medya/hero-arka-plan.jpg) center/cover no-repeat!important}header.hero::before{background:linear-gradient(180deg,rgba(8,9,12,.6) 0%,rgba(8,9,12,.58) 40%,rgba(8,9,12,.78) 100%)!important}.hero h1,.hero p.slogan,.hero .ust-yazi{text-shadow:0 2px 18px rgba(0,0,0,.9)}</style>
 </head>
@@ -757,6 +756,7 @@ html{scroll-behavior:smooth}
                         <button type="button" class="btn cerceve" id="sh-geri" hidden>← Geri</button>
                         <button type="button" class="btn altin" id="sh-ileri" style="margin-left:auto">Devam →</button>
                         <button type="submit" class="btn yesil" id="sh-gonder" hidden style="margin-left:auto">WhatsApp'tan Gönder</button>
+                        <p style="font-size:.78rem;color:#94a3b8;margin:10px 0 0;flex-basis:100%">Bilgileriniz yalnızca teklif için WhatsApp'a iletilir, sitede saklanmaz. <a href="/gizlilik-ve-kvkk.html">Aydınlatma metni</a></p>
                     </div>
                 </div>
             </form>
@@ -778,7 +778,7 @@ html{scroll-behavior:smooth}
         </div>
         <div>&copy; <span id="yil"></span> Akd Yapı Dekorasyon &bull; Mevlüt Akdere</div>
         <div style="margin-top:8px;font-size:.78rem;opacity:.6">Bu site, ziyaret istatistikleri için Google Analytics kullanır.</div>
-    </footer>
+    <br><a href="/gizlilik-ve-kvkk.html">Gizlilik ve KVKK</a> &bull; <a href="#" onclick="cerezAyar&&cerezAyar();return false">Çerez Ayarları</a></footer>
 
     <div class="sabit-bar">
         <a class="sb-ara" href="tel:+905332506002">📞 Ara</a>

@@ -433,8 +433,7 @@ html{scroll-behavior:smooth}
 ::selection{background:#d4af37;color:#111}
 @media (prefers-reduced-motion:reduce){a[href^="tel:"]::after,a[href*="wa.me"]::after,button[type=submit]::after{animation:none;display:none}}
 </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-MR0WM1WR3Y"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MR0WM1WR3Y');</script>
+<script>window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};</script><script src="/cerez.js" defer></script>
 <script>document.addEventListener('click',function(e){try{var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'',n=null;if(h.indexOf('tel:')===0)n='telefon_tiklama';else if(h.indexOf('wa.me')>-1||h.indexOf('whatsapp')>-1)n='whatsapp_tiklama';else if(h.indexOf('maps.app.goo.gl')>-1||h.indexOf('google.com/maps')>-1)n='harita_tiklama';else if(h.indexOf('instagram.com')>-1)n='instagram_tiklama';if(n&&window.gtag)gtag('event',n,{sayfa:location.pathname});}catch(x){}},true);</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Fotoğraflar | Akd Yapı Dekorasyon","description":"Asma tavan, TV ünitesi, çıta, gardırop ve mutfak dolabı işlerimizin fotoğrafları.","url":"https://akdyapidekorasyon.com.tr/fotograflar.html","isPartOf":{"@type":"WebSite","name":"Akd Yapı Dekorasyon","url":"https://akdyapidekorasyon.com.tr/"}}</script>
 </head>
@@ -498,7 +497,7 @@ html{scroll-behavior:smooth}
 
     <footer>
         <div>&copy; <span id="yil"></span> Akd Yapı Dekorasyon &bull; Mevlüt Akdere</div>
-    </footer>
+    <br><a href="/gizlilik-ve-kvkk.html">Gizlilik ve KVKK</a> &bull; <a href="#" onclick="cerezAyar&&cerezAyar();return false">Çerez Ayarları</a></footer>
 
     <div class="sabit-bar">
         <a class="sb-ara" href="tel:+905332506002">📞 Ara</a>
